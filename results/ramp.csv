@@ -1,0 +1,13 @@
+ts,engine,build,params,conc,qps,mean_ms,p50_ms,p95_ms,p99_ms,littles_L,server_cores,throttled_pct,errors
+2026-12-07 23:28:12,pg-hnsw,,ef_search=40,1,0.0,nan,nan,nan,nan,nan,,,1
+2026-12-07 23:30:23,pg-hnsw,,ef_search=40,2,0.0,nan,nan,nan,nan,nan,,,2
+2026-12-07 23:32:35,pg-hnsw,,ef_search=40,4,0.0,nan,nan,nan,nan,nan,,,4
+2026-12-07 23:34:49,pg-hnsw,,ef_search=40,8,0.0,nan,nan,nan,nan,nan,,,8
+2026-12-07 23:37:01,pg-hnsw,,ef_search=40,16,0.0,nan,nan,nan,nan,nan,,,16
+2026-12-07 23:50:21,pg-hnsw,,ef_search=40,1,300.0,3.33,3.22,4.63,6.22,1.0,,,0
+2026-12-07 23:50:34,pg-hnsw,,ef_search=40,2,667.3,3.0,2.9,3.92,4.95,2.0,,,0
+2026-12-07 23:50:47,pg-hnsw,,ef_search=40,4,1175.5,3.4,3.01,5.0,7.01,4.0,,,0
+2026-12-07 23:51:01,pg-hnsw,,ef_search=40,8,1459.1,5.48,5.0,8.99,14.22,8.0,,,0
+2026-12-07 23:51:14,pg-hnsw,,ef_search=40,16,1614.4,9.91,9.49,15.16,20.37,16.0,,,0
+2026-12-07 23:51:27,pg-hnsw,,ef_search=40,32,1342.1,23.87,21.99,40.14,72.45,32.04,,,0
+2026-12-07 23:51:41,pg-hnsw,,ef_search=40,64,1035.8,61.93,54.4,129.52,182.82,64.15,,,0
