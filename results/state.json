@@ -15,18 +15,18 @@
     "ts": "2026-12-07 23:57:22"
   },
   "pg": {
-    "engine": "pg-vchordrq",
+    "engine": "pg-halfvec",
     "build": {},
     "metrics": {
       "load_s": 0.0,
-      "build_s": 25.1,
+      "build_s": 130.8,
       "plan_uses_index": true,
-      "table_mb": 394.4,
-      "index_mb": 394.4,
-      "live_rows": 95000,
-      "dead_rows": 0,
-      "mem_mb": 1015.0
+      "table_mb": 395.7,
+      "index_mb": 185.6,
+      "live_rows": 92661,
+      "dead_rows": 2995,
+      "mem_mb": 1059.8
     },
-    "ts": "2026-12-09 06:10:37"
+    "ts": "2026-12-09 06:36:20"
   }
 }
